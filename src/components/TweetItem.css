@@ -1,0 +1,70 @@
+.tweet-item {
+    background-color: white;
+    border: 1px solid #e1e8ed;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 0.75rem;
+    transition: box-shadow 0.2s;
+}
+
+.tweet-item:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.tweet-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.tweet-username {
+    font-weight: bold;
+    color: #1da1f2;
+    font-size: 1rem;
+}
+
+.tweet-date {
+    color: #657786;
+    font-size: 0.875rem;
+}
+
+.tweet-text {
+    color: #14171a;
+    line-height: 1.5;
+    margin: 0;
+    word-wrap: break-word;
+}
+
+/* Estilos para retweets */
+.tweet-item.retweet {
+    background-color: #f7f9fa;
+    border-left: 3px solid #1da1f2;
+}
+
+.retweet-info {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.75rem;
+    color: #657786;
+    font-size: 0.875rem;
+}
+
+.retweet-icon {
+    font-size: 1rem;
+}
+
+.retweet-by {
+    font-weight: 500;
+    color: #1da1f2;
+}
+
+.retweet-date {
+    margin-left: auto;
+}
+
+.original-tweet {
+    padding-left: 1rem;
+    border-left: 2px solid #e1e8ed;
+}
